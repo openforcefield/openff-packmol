@@ -37,8 +37,8 @@ packmol = "20.*"
 [feature.standalone21plus.dependencies]
 packmol = ">=21"
 
-# [feature.v100.pypi-options.dependency-overrides]
-# packmol = "=100.*"
+[feature.v100.pypi-options.dependency-overrides]
+packmol = "==100.*"
 
 [feature.v100.pypi-dependencies]
 packmol = "==100.*"
